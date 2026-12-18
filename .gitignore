@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.log
+
+# Rust / Tauri
+target/
+src-tauri/target/
+src-tauri/gen/
+.env
+.env.*
+
+# Local runtime and secrets
+.env.local
+*.key
+*.pem
+secrets/
